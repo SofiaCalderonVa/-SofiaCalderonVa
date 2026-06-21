@@ -44,9 +44,9 @@ I believe data is most powerful when it's in service of understanding: not just 
 
 ## What I think about
 
-- 🧠 How the brain encodes decisions, and what that tells us about modeling behavior
-- 📊 Causal inference and the difference between correlation and what actually moves the needle
-- 📐 Probability theory as a language for reasoning under uncertainty
-- 🕸️ How social and market networks amplify or dampen individual decisions
+- How the brain encodes decisions, and what that tells us about modeling behavior
+- Causal inference and the difference between correlation and what actually moves the needle
+- Probability theory as a language for reasoning under uncertainty
+- How social and market networks amplify or dampen individual decisions
 
 ---
